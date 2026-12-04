@@ -1,6 +1,7 @@
 **Preen**
 
 - [Home](Home)
+- [Tour](Tour)
 - [Installing](Installing)
 - [Getting started](Getting-Started)
 - [Getting an API key](Getting-an-API-Key)

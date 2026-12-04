@@ -26,7 +26,7 @@ You need an API key from OpenRouter or TypeSafe. [Getting an API key](Getting-an
 
 ## Start here
 
-New to Preen? Take the [Tour](Tour) first: ten screens, two minutes.
+New to Preen? Take the [Tour](Tour) first: every screen, with a picture of each.
 
 1. [Installing](Installing)
 2. [Getting an API key](Getting-an-API-Key)
